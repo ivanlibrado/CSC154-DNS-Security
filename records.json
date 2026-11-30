@@ -1,0 +1,4 @@
+[
+  {"name": "www.example.com", "type": "A", "address": "192.168.1.10"},
+  {"name": "mail.example.com", "type": "A", "address": "192.168.1.20"}
+]
